@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: radial-gradient(ellipse at bottom, #007f5f 0%, #001f2f 100%);
+}
+
+body::before {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=MnwxNjI5NjR8MHwxfHNlYXJjaHwxfHxnYWxheHklMjBzdGFyfGVufDB8fHx8MTY5NzY3NzI3MA&ixlib=rb-4.0.3&q=80&w=1920') no-repeat center center;
+  background-size: cover;
+  z-index: -1;
+  animation: moveStars 60s linear infinite;
+  opacity: 0.5;
+}
+
+@keyframes moveStars {
+  0% { transform: translate(0,0); }
+  100% { transform: translate(-500px,-500px); }
+}
+
+.container {
+  position: relative;
+  background: rgba(0, 47, 52, 0.8);
+  padding: 40px;
+  border-radius: 20px;
+  width: 420px;
+  text-align: center;
+  box-shadow: 0 0 25px rgba(0,255,180,0.6);
+  z-index: 1;
+}
